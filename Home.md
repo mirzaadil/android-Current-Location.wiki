@@ -1,0 +1,3 @@
+Welcome to the android-Current-Location wiki!
+Android GPS is old process to get Current Location.So, Location Manager, I explained how to get device location (latitude & longitude) using the older android APIs. Now google introduced new way of getting device location using the Google Play Services.
+A newer api called **## FusedLocationApi** was introduced which connects with GoogleApiClient and gives us the best location available.
